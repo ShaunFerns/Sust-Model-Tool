@@ -1,0 +1,10 @@
+Update default costs and term length for financial calculations
+
+Update default staff cost per hour to 260 and weeks per term to 15 in client/src/lib/types.ts.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 81c0a011-4b2c-440b-aa74-51ae62543e5e
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 187484d7-a5e6-4a27-a219-ce5a77011f0b
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/b487a282-26db-4ea3-a460-3aabbba8e819/81c0a011-4b2c-440b-aa74-51ae62543e5e/TVmCey4
+Replit-Helium-Checkpoint-Created: true

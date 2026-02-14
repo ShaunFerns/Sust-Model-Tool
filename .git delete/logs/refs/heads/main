@@ -1,0 +1,8 @@
+0000000000000000000000000000000000000000 c9471b7c74986c1484e8be55ee6bf06d2e781ae9 sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770986824 +0000	commit (initial): Initial commit
+c9471b7c74986c1484e8be55ee6bf06d2e781ae9 7a1b3a12f87ae47c69b48cfd830fad91e1637d2a sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770986839 +0000	commit: Extracted stack files
+7a1b3a12f87ae47c69b48cfd830fad91e1637d2a c51499ae2dbca6c29b88b4f0bda446b406d1961e sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770987138 +0000	commit: Establish core application structure and design for sustainability modelling tool
+c51499ae2dbca6c29b88b4f0bda446b406d1961e 8bf4efde55f2099aa94419fc2a249fd86f4f33fc sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770988052 +0000	commit: Update CSI weighting to be more intuitive and user-friendly
+8bf4efde55f2099aa94419fc2a249fd86f4f33fc 88f78c2d065a1c3613a3154dcabb07fd4aca3905 sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770988248 +0000	commit: Update application to use Euro currency and add module metadata
+88f78c2d065a1c3613a3154dcabb07fd4aca3905 4dba7419b6bc5a6907a3a092e46a022854fb99c1 sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770989578 +0000	commit: Published your App
+4dba7419b6bc5a6907a3a092e46a022854fb99c1 3cbe8bb4b00d4f1ed47dd6a50280e78bd48958f9 sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770994470 +0000	commit: Update default settings and add input controls for course delivery parameters
+3cbe8bb4b00d4f1ed47dd6a50280e78bd48958f9 9684bb7b2cbe74c14c224a85ad5dabb35cba129a sfernsy <37530673-sfernsy@users.noreply.replit.com> 1770995081 +0000	commit: Update default costs and term length for financial calculations
